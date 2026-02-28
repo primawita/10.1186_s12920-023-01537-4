@@ -93,7 +93,7 @@ Differential expression analysis was performed using **limma** (RB vs. Normal, t
 
 Notable upregulated genes include **MYCN**, **UHRF1**, and **E2F1**. Notable downregulated genes include **SPRY2**, **PPEF2**, **FAM169A**, and **GABRA1**.
 
-**Volcano plot:** [`results/figures/deg/fig2A_volcano.png`](results/figures/deg/fig2A_volcano.png)
+**Volcano plot:** ![`results/figures/deg/fig2A_volcano.png`](results/figures/deg/fig2A_volcano.png)
 
 The volcano plot displays all tested genes, with upregulated DEGs in red, downregulated DEGs in blue, and non-significant genes in grey. Vertical dashed lines mark |log2FC| = 1 and the horizontal dashed line marks FDR = 0.05. The top 20 most significant genes are labeled.
 
@@ -105,7 +105,7 @@ The volcano plot displays all tested genes, with upregulated DEGs in red, downre
 
 The heatmap shows expression of the top 50 most significant DEGs (sorted by adjusted p-value) across all 45 samples, with row-wise z-score scaling.
 
-**Heatmap:** [`results/figures/deg/fig2B_heatmap_topDEGs.png`](results/figures/deg/fig2B_heatmap_topDEGs.png)
+**Heatmap:** ![`results/figures/deg/fig2B_heatmap_topDEGs.png`](results/figures/deg/fig2B_heatmap_topDEGs.png)
 
 Annotation tracks distinguish RB vs. Normal samples (red/blue) and batch origin (GSE110811/GSE24673). Hierarchical clustering separates RB samples from Normal samples, confirming robust differential expression patterns.
 
@@ -131,7 +131,7 @@ Intersection of 307 DEGs with 67 MEcyan module genes:
 | WGCNA MEcyan module genes | 67 |
 | **DERBGs (intersection)** | **1 (UHRF1)** |
 
-**Venn diagram:** [`results/figures/deg/fig2C_venn_DERBGs.png`](results/figures/deg/fig2C_venn_DERBGs.png)
+**Venn diagram:** ![`results/figures/deg/fig2C_venn_DERBGs.png`](results/figures/deg/fig2C_venn_DERBGs.png)
 
 **UHRF1** (Ubiquitin-like with PHD and Ring Finger domains 1) was identified as the single DERBG: significantly upregulated (logFC = +1.22, adj.p = 2.17×10⁻⁵) and a member of the top RB-correlated WGCNA module.
 
@@ -158,8 +158,8 @@ Enrichment analysis was performed on **UHRF1** using `clusterProfiler` (org.Hs.e
 | GO:0006974 | DNA damage response | 0.021 |
 
 **Plots:**
-- [`results/figures/enrichment/fig3C_GO_BP_barplot.png`](results/figures/enrichment/fig3C_GO_BP_barplot.png)
-- [`results/figures/enrichment/fig3C_GO_BP_dotplot.png`](results/figures/enrichment/fig3C_GO_BP_dotplot.png)
+- ![`results/figures/enrichment/fig3C_GO_BP_barplot.png`](results/figures/enrichment/fig3C_GO_BP_barplot.png)
+- ![`results/figures/enrichment/fig3C_GO_BP_dotplot.png`](results/figures/enrichment/fig3C_GO_BP_dotplot.png)
 
 #### Gene Ontology — Cellular Component (CC)
 
@@ -182,8 +182,8 @@ Enrichment analysis was performed on **UHRF1** using `clusterProfiler` (org.Hs.e
 | GO:0140006 | Histone H3 reader activity | 0.009 |
 
 **Plots:**
-- [`results/figures/enrichment/fig3C_GO_MF_barplot.png`](results/figures/enrichment/fig3C_GO_MF_barplot.png)
-- [`results/figures/enrichment/fig3C_GO_MF_dotplot.png`](results/figures/enrichment/fig3C_GO_MF_dotplot.png)
+- ![`results/figures/enrichment/fig3C_GO_MF_barplot.png`](results/figures/enrichment/fig3C_GO_MF_barplot.png)
+- ![`results/figures/enrichment/fig3C_GO_MF_dotplot.png`](results/figures/enrichment/fig3C_GO_MF_dotplot.png)
 
 #### KEGG Pathway
 
